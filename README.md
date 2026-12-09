@@ -1,40 +1,31 @@
-# Stefan Linner | LinneRProgramming
+# Stefan Linner
 
-## 👋 About Me
-R Software developer specializing in automating office tasks, creating interactive dashboards, and building data-driven business solutions - helping businesses save time and make better decisions.
+I build data apps in R and Python, and the infrastructure that gets them live. Most of it is client work through [LinneRProgramming](https://www.linnerprogramming.com/en/), my own company. [Case studies](https://www.linnerprogramming.com/en/references/)
 
-## 💻 What I Do
-- Develop custom solutions to automate Microsoft Office workflows (Excel, Word, PowerPoint)
-- Create interactive dashboards and data visualizations with R Shiny
-- Build pragmatic business applications that replace repetitive manual processes
-- Automate workflows and enhance applications with AI integrations
-- Contribute to open-source R packages and projects
+## What I do
 
-## 🛠️ Tech Stack
-- **Languages**: R, SQL, HTML/CSS, JavaScript
-- **Frameworks**: Shiny, RMarkdown, Quarto
-- **Data & Analytics**: DuckDB, data.table, tidyverse
-- **AI Tools**: ellmer, ragnar, shinychat
-- **Deployment**: Docker, ShinyProxy, AWS, CI/CD, Git
+- **Data apps:** Shiny apps and plumber APIs, built as R packages with tests (golem, testthat)
+- **Reports from code:** Word, PowerPoint and Excel in a client's corporate design, with Quarto, officer and flextable
+- **Data pipelines:** targets, DuckDB, data.table, tidyverse
+- **Getting it live:** Docker, ShinyProxy and Kubernetes on AWS or Hetzner, deployed with GitHub Actions
+- **AI:** coding agents such as Claude Code with shared rules, skills and MCP servers, and ellmer, ragnar and shinychat when an app itself needs an LLM
 
-## 🌱 Current Focus
-Currently exploring practical applications of AI for enhancing office automation and data interpretation, including:
-- Building AI-powered applications with ellmer, ragnar, and shinychat
-- Automating complex workflows using LLMs
-- Integrating conversational AI into Shiny dashboards
-- High-performance analytics with DuckDB
+Languages: R, Python, SQL, JavaScript
 
-## 👥 Open for Collaboration
-I'm always interested in collaborating on R projects, especially those related to:
-- Office automation
-- Interactive dashboard development
-- AI application development and LLM integrations
-- Data visualization
-- Open source R package development
+## Current focus
 
-## 📫 Let's Connect
-- Email: stefan@linnerprogramming.com
-- LinkedIn: [Stefan Linner](https://www.linkedin.com/in/stefan-linner-93678b1a1/)
-- Website: [linnerprogramming.com](https://linnerprogramming.com)
+How teams can build with AI and still ship something their IT is happy to run. It's what I work on most, and what I write about on [LinkedIn](https://www.linkedin.com/in/stefan-linner-93678b1a1/).
 
-If you're interested in working together or have a project where my skills might be useful, don't hesitate to reach out!
+## Things I've made
+
+- [**boostrq**](https://github.com/stefanlinner/boostrq) ([CRAN](https://cran.r-project.org/package=boostrq)): boosting regression quantiles, the algorithm from my paper *Pinball boosting of regression quantiles* (Computational Statistics & Data Analysis, 2024)
+- [**tidyMC**](https://github.com/stefanlinner/tidyMC) ([CRAN](https://cran.r-project.org/package=tidyMC)): Monte Carlo simulations, from the parameter grid to the summary table
+- **mlr4all:** a Shiny app for machine learning with mlr3 without writing code, presented at ShinyConf 2024
+- Fixes and features in ellmer, officer, mapgl, duckplyr, ducklake-r and teal
+
+<!-- ## Latest post
+[Title](https://www.linnerprogramming.com/en/blog/...) -->
+
+## Contact
+
+stefan@linnerprogramming.com · [LinkedIn](https://www.linkedin.com/in/stefan-linner-93678b1a1/) · [linnerprogramming.com](https://www.linnerprogramming.com/en/)
